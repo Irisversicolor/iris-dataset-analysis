@@ -1,0 +1,134 @@
+
+1. TIÊU ĐỀ
+
+Cơ sở dữ liệu thực vật Iris.
+
+Cập nhật ngày 21 tháng 9 bởi C. Blake – bổ sung thông tin về những sai lệch trong dữ liệu.
+
+2. NGUỒN DỮ LIỆU
+
+(a) Người tạo: R. A. Fisher
+(b) Người cung cấp dữ liệu: Michael Marshall (MARSHALL%PLU@io.arc.nasa.gov)
+(c) Ngày: Tháng 7 năm 1988
+
+3. CÁC NGHIÊN CỨU VÀ ỨNG DỤNG TRƯỚC ĐÂY
+
+Các ấn phẩm: Có quá nhiều để liệt kê hết! Dưới đây là một số ví dụ.
+
+1. Fisher, R. A.
+Bài báo: “Việc sử dụng nhiều phép đo trong các vấn đề phân loại theo đặc điểm học.”
+Đăng trên Annual Eugenics, tập 7, phần II, trang 179–188 (1936); đồng thời được xuất bản trong cuốn “Contributions to Mathematical Statistics” (John Wiley, New York, 1950).
+
+2. Duda, R. O. và Hart, P. E. (1973)
+Cuốn sách: “Phân loại mẫu và phân tích cảnh vật.”
+Nhà xuất bản John Wiley & Sons.
+ISBN: 0-471-22361-1. Xem trang 218.
+
+3. Dasarathy, B. V. (1980)
+Bài báo: “Khảo sát vùng lân cận: Một cấu trúc hệ thống mới và quy tắc phân loại để nhận dạng trong môi trường bị quan sát một phần.”
+Đăng trên IEEE Transactions on Pattern Analysis and Machine Intelligence, tập PAMI-2, số 1, trang 67–71.
+Kết quả:
+- Tỷ lệ phân loại sai rất thấp.
+- Tỷ lệ phân loại sai đối với lớp Setosa là 0%.
+
+4. Gates, G. W. (1972)
+Bài báo: “Quy tắc láng giềng gần nhất rút gọn.”
+Đăng trên IEEE Transactions on Information Theory, tháng 5 năm 1972, trang 431–433.
+Kết quả:
+- Tỷ lệ phân loại sai một lần nữa rất thấp.
+
+5. Các tài liệu khác
+Xem thêm Kỷ yếu MLC năm 1988, trang 54–64.
+Hệ thống phân cụm khái niệm AUTOCLASS II của Cheeseman và cộng sự đã tìm ra 3 nhóm trong dữ liệu.
+
+4. THÔNG TIN LIÊN QUAN
+
+- Đây có lẽ là một trong những bộ dữ liệu nổi tiếng nhất trong lĩnh vực nhận dạng mẫu (Pattern Recognition).
+- Bài báo của Fisher là một công trình kinh điển trong lĩnh vực này và vẫn thường xuyên được trích dẫn cho đến ngày nay (xem ví dụ Duda và Hart).
+- Bộ dữ liệu chứa 3 lớp, mỗi lớp có 50 mẫu. Mỗi lớp tương ứng với một loại cây hoa Iris.
+- Một lớp có thể được phân tách tuyến tính khỏi hai lớp còn lại; tuy nhiên, hai lớp còn lại không thể phân tách tuyến tính với nhau.
+- Thuộc tính cần dự đoán: loại cây hoa Iris.
+- Đây là một miền dữ liệu cực kỳ đơn giản.
+
+Thông tin về sai lệch dữ liệu:
+Bộ dữ liệu này có một số điểm khác biệt so với dữ liệu được trình bày trong bài báo của Fisher. Những sai lệch này được Steve Chadwick phát hiện.
+
+Mẫu thứ 35 nên có giá trị:
+4.9, 3.1, 1.5, 0.2, "Iris-setosa"
+Sai sót nằm ở thuộc tính thứ tư.
+
+Mẫu thứ 38 nên có giá trị:
+4.9, 3.6, 1.4, 0.1, "Iris-setosa"
+Sai sót nằm ở thuộc tính thứ hai và thứ ba.
+
+5. SỐ LƯỢNG MẪU
+
+Tổng cộng có 150 mẫu, trong đó mỗi lớp có 50 mẫu.
+
+6. SỐ LƯỢNG THUỘC TÍNH
+
+Có 4 thuộc tính dự đoán dạng số và 1 thuộc tính phân lớp.
+
+7. THÔNG TIN VỀ CÁC THUỘC TÍNH
+
+1. Sepal length: Chiều dài đài hoa, tính bằng cm.
+2. Sepal width: Chiều rộng đài hoa, tính bằng cm.
+3. Petal length: Chiều dài cánh hoa, tính bằng cm.
+4. Petal width: Chiều rộng cánh hoa, tính bằng cm.
+5. Class: Loại hoa, gồm:
+   - Iris Setosa
+   - Iris Versicolour
+   - Iris Virginica
+
+8. GIÁ TRỊ THUỘC TÍNH BỊ THIẾU
+
+Không có giá trị thuộc tính nào bị thiếu.
+
+THỐNG KÊ TỔNG HỢP
+
+Thuộc tính                 Min    Max    Mean    SD      Tương quan với lớp
+Chiều dài đài hoa          4.3    7.9    5.84    0.83    0.7826
+Chiều rộng đài hoa         2.0    4.4    3.05    0.43   -0.4194
+Chiều dài cánh hoa         1.0    6.9    3.76    1.76    0.9490 (cao)
+Chiều rộng cánh hoa        0.1    2.5    1.20    0.76    0.9565 (cao)
+
+Giải thích:
+- Min (Minimum): Giá trị nhỏ nhất.
+- Max (Maximum): Giá trị lớn nhất.
+- Mean: Giá trị trung bình.
+- SD (Standard Deviation): Độ lệch chuẩn, thể hiện mức độ phân tán của dữ liệu quanh giá trị trung bình.
+- Class Correlation: Hệ số tương quan giữa thuộc tính và lớp hoa.
+
+Hai thuộc tính chiều dài cánh hoa và chiều rộng cánh hoa có hệ số tương quan với lớp rất cao, lần lượt là 0.9490 và 0.9565. Điều này gợi ý rằng hai thuộc tính này có khả năng giúp phân biệt các loại hoa Iris khá tốt.
+
+9. PHÂN BỐ CÁC LỚP
+
+Mỗi lớp chiếm 33,3% tổng số dữ liệu.
+
+Iris Setosa:       50 mẫu — 33,3%
+Iris Versicolour:  50 mẫu — 33,3%
+Iris Virginica:    50 mẫu — 33,3%
+Tổng cộng:        150 mẫu — 100%
+
+MỘT SỐ KHÁI NIỆM QUAN TRỌNG
+
+1. Sample (mẫu dữ liệu)
+Một mẫu tương ứng với một bông hoa được đo đạc. Dataset có 150 mẫu, tức là có thông tin đo đạc của 150 bông hoa.
+
+2. Feature (đặc trưng/thuộc tính)
+Các số đo như chiều dài đài hoa, chiều rộng đài hoa, chiều dài cánh hoa và chiều rộng cánh hoa. Đây là những thông tin có thể dùng để phân tích hoặc dự đoán loại hoa.
+
+3. Class / Target (lớp / biến mục tiêu)
+Tên loại hoa: Setosa, Versicolour hoặc Virginica. Đây là kết quả mà chúng ta muốn giải thích hoặc dự đoán dựa trên các đặc trưng.
+
+Ví dụ một dòng dữ liệu:
+5.1,3.5,1.4,0.2,Iris-setosa
+
+Có thể hiểu:
+- Chiều dài đài hoa: 5.1 cm.
+- Chiều rộng đài hoa: 3.5 cm.
+- Chiều dài cánh hoa: 1.4 cm.
+- Chiều rộng cánh hoa: 0.2 cm.
+- Loại hoa: Iris Setosa.
+
+Đây là nền tảng để sử dụng Pandas tạo bảng dữ liệu, NumPy tính toán và Matplotlib trực quan hóa.
