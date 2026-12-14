@@ -13,7 +13,7 @@ Dự án sử dụng Pandas để xử lý dữ liệu và Matplotlib để tr�
 - Phân tích sự khác biệt giữa các loài hoa
 - Khảo sát tương quan giữa các thuộc tính
 - Trực quan hóa dữ liệu bằng biểu đồ
-- Sinh báo cáo phân tích tự động
+
 
 ## Cấu trúc dự án
 
